@@ -1,42 +1,23 @@
-- 👋 Hi, I’m @AngusPrimeYang, Full-stack Developer, maybe.
+# Hi, I'm Angus
 
-- 👀 I’m interested in
+Full-stack software engineer with 10+ years of development experience, focused on enterprise systems, backend APIs, and AWS.
 
- * Architecting on AWS
- * AWS CDK
- * python 3.9/3.13+
- * kiro/copilot/cursor
- * docker/podman
- * 
- * asp.net 5/6/8/10+
- * Java 8/11/17+
- * Spring Framework
- * Wildfly (7/)8/10/11/16/24
- * MS SQL Server 2008/2016/2022/2026+
- * Mongo 2/3/4/5+
- * 
- * javascript SE6+
- * jquery 2/3
- * bootstrap 3/4/5+
- * vue 2/3+
- * D3
- * Google Apps Script
- * TGOS(Taiwan Geospatial One Stop)
- * oauth 2+
+## What I work on
 
-- 🌱 I’m currently learning ...
+- **AWS / Python backend:** Python Lambda (60+ functions maintained and optimized), AWS CDK, API Gateway, EventBridge, CloudFront, S3, ECS Fargate, CloudWatch, and OpenSearch maintenance
+- **Enterprise systems:** Java with Spring Framework, .NET Core / ASP.NET, RESTful APIs, and cross-system integration
+- **Data:** MS SQL Server and MongoDB
+- **Frontend:** HTML / CSS / JavaScript, ASP.NET Razor / Blazor
+- **Delivery:** GitLab CI/CD, GitHub, Gitea, and WSL / Docker development environments
 
- * kiro/copilot/cursor
- * Spring Boot
- * RESTful API
- * vue 3 or other frontend framework
+My background includes long-term work on systems for central-government agencies and related foundations, covering system analysis, architecture design, and integration across multiple systems.
 
-- 💞️ I’m looking to collaborate on ...
+## Interests
 
- * About How to improve Information Transparency
+- AWS architecture and serverless systems
+- Backend and full-stack engineering for remote teams
+- AI-assisted development workflows, including MCP-based workflows that support RAG
 
-- 📫 How to reach me ...
+## Contact
 
- * asd16543@gmail.com
-
-
+- GitHub: https://github.com/AngusPrimeYang
